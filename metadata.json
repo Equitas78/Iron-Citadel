@@ -1,0 +1,6 @@
+{
+  "name": "Iron Citadel 3D",
+  "description": "Classic Wolfenstein-style 3D raycasting shooter with animated weapons, two enemy archetypes, multi-level campaign, and an interactive level builder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
